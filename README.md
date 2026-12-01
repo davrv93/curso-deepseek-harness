@@ -4,14 +4,14 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Tres sesiones prácticas para usar un agente con tu propia cuenta de DeepSeek y documentar un sistema real: creas la cuenta, recargas saldo y configuras tu API key en DeepSeek Harness; eliges uno de 15 sistemas de práctica (SPA completas con roles, reportes, cálculos y mecanismos de seguridad) y le tomas la «foto»; mides cuánto consume el agente al describirlo; y entregas documentación comprobable: descripción por roles, auditoría de seguridad y mapa del sistema. Clases en vivo por Zoom los martes 17 y 24 de noviembre y 1 de diciembre de 2026, de 7:30 a 9:00 pm (Lima).
 
-**3 sesiones** · 2 dictadas · 1 con grabación · 1 con video resumen
+**3 sesiones** · 2 dictadas · 1 con grabación · 2 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
 | 1 | Grupo 1 | mar 17 nov 2026, 7:30 p. m. | [Sesión 1 · Los manuales se hacen solos: documenta un sistema con tu agente](#dh-01) | — | 3 |
-| 2 | Grupo 1 | mar 24 nov 2026, 7:30 p. m. | [Sesión 2 · Mide y reduce el consumo](#dh-02) | [▶ ver](https://us06web.zoom.us/rec/share/1MJsRjXeU77jxO2a2Z1FNr0h85p232rNrolNi_rVlmS8-lNy-hX5_IE-AOx_7o3N.kmVB5LvS85yrbMDd?pwd=DKhyn9Q45Feu1hIq3AAAIAAAAIm637p2YyAQWtQMxxbmKyN7dFoc6oCScMEXA1FIttGQEoImU3ZIEHJc0OdJRAAOiDAwMDAwNA) | — |
+| 2 | Grupo 1 | mar 24 nov 2026, 7:30 p. m. | [Sesión 2 · Mide y reduce el consumo](#dh-02) | [▶ ver](https://us06web.zoom.us/rec/share/1MJsRjXeU77jxO2a2Z1FNr0h85p232rNrolNi_rVlmS8-lNy-hX5_IE-AOx_7o3N.kmVB5LvS85yrbMDd?pwd=DKhyn9Q45Feu1hIq3AAAIAAAAIm637p2YyAQWtQMxxbmKyN7dFoc6oCScMEXA1FIttGQEoImU3ZIEHJc0OdJRAAOiDAwMDAwNA) | 1 |
 | 3 | Grupo 1 | mar 1 dic 2026, 7:30 p. m. | [Sesión 3 · Describe por roles, audita y valida tu sistema](#dh-03) | próxima | — |
 
 <a id="dh-01"></a>
@@ -71,6 +71,9 @@ Lo que aprendes:
 - Acotar archivos, líneas por comando, alcance de búsqueda, resumen reutilizado y tareas por rol, y dejar un informe y una rutina reproducible
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/1MJsRjXeU77jxO2a2Z1FNr0h85p232rNrolNi_rVlmS8-lNy-hX5_IE-AOx_7o3N.kmVB5LvS85yrbMDd?pwd=DKhyn9Q45Feu1hIq3AAAIAAAAIm637p2YyAQWtQMxxbmKyN7dFoc6oCScMEXA1FIttGQEoImU3ZIEHJc0OdJRAAOiDAwMDAwNA) · código `pn41tU^1`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-deepseek-harness/releases/download/videos/dh-02-resumen-1min.mp4)
 
 📂 **Material:**
 - Guía visual de la sesión 2 (12 diapositivas)
